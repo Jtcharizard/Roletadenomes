@@ -24,22 +24,6 @@ O projeto foi criado com foco em praticar desenvolvimento web, manipulação do 
 - CSS3
 - JavaScript
 
-## 📂 Estrutura do projeto
-Roletadenomes/
-│
-├── index.html
-├── css/
-│ └── style.css
-├── js/
-│ ├── app.js
-│ ├── audio-manager.js
-│ ├── roulette-engine.js
-│ └── roulette-manager.js
-├── audio/
-│ ├── spin.mp3
-│ └── winner.wav
-└── favicon.png
-
 ## ▶️ Como executar
 
 1. Baixe ou clone o repositório.
