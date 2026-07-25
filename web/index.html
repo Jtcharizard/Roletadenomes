@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Roleta de Nomes</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+
+</head>
+
+
+<body>
+
+
+<div class="layout">
+
+
+    <main class="area-roletas">
+
+
+        <header class="topo">
+
+            <h1>
+                Roleta de Nomes
+            </h1>
+
+            <p>
+                Charizard Systems- Todos os direitos reservados. &reg;
+            </p>
+
+        </header>
+
+
+
+
+
+        <section class="container-roletas">
+
+
+
+            <div class="card-roleta">
+
+
+                <h2>
+                    Roleta 1
+                </h2>
+
+
+
+                <canvas 
+                    id="roletaCanvas1"
+                    width="500"
+                    height="500">
+                </canvas>
+
+
+
+                <button id="btnGirar1">
+
+                    Girar Roleta 1
+
+                </button>
+
+
+            </div>
+
+
+
+
+
+            <div class="card-roleta">
+
+
+                <h2>
+                    Roleta 2
+                </h2>
+
+
+
+                <canvas 
+                    id="roletaCanvas2"
+                    width="500"
+                    height="500">
+                </canvas>
+
+
+
+                <button id="btnGirar2">
+
+                    Girar Roleta 2
+
+                </button>
+
+
+            </div>
+
+
+
+
+        </section>
+
+
+    </main>
+        <aside class="painel-direito">
+
+
+
+        <section class="painel-controle">
+
+
+
+            <h2>
+                Controle
+            </h2>
+
+
+
+
+            <div class="selecao-roleta">
+
+
+                <button id="selecionarRoleta1"
+                        class="roleta-selecionada">
+
+                    Roleta 1
+
+                </button>
+
+
+
+                <button id="selecionarRoleta2">
+
+                    Roleta 2
+
+                </button>
+
+
+            </div>
+
+
+
+
+
+
+
+            <div class="adicionar-nome">
+
+
+                <input 
+                    type="text"
+                    id="inputNome"
+                    placeholder="Digite um participante">
+
+
+
+                <button id="btnAdicionar">
+
+                    Adicionar
+
+                </button>
+
+
+
+            </div>
+
+
+
+
+
+
+
+            <div class="informacoes">
+
+
+                <h3>
+                    Participantes:
+                    <span id="totalParticipantes">
+                        0
+                    </span>
+                </h3>
+
+
+
+                <ul id="listaParticipantes">
+
+                </ul>
+
+
+
+            </div>
+
+
+
+
+
+
+
+            <div class="acoes">
+                <button id="btnSom">
+
+                🔊 Som ligado
+
+                </button>
+
+
+                <button id="btnLimpar">
+
+                    Limpar participantes
+
+                </button>
+
+
+
+
+                <label>
+
+                    <input 
+                        type="checkbox"
+                        id="removerVencedor">
+
+
+                    Remover vencedor automaticamente
+
+                </label>
+
+
+
+            </div>
+
+
+
+        </section>
+                        <section class="resultado">
+
+
+
+                <h2>
+                    Resultado
+                </h2>
+
+
+
+
+                <h3 id="nomeVencedor">
+
+                    Nenhum vencedor ainda
+
+                </h3>
+
+
+
+
+                <p id="numeroRoleta">
+
+                    -
+
+                </p>
+
+
+
+            </section>
+
+
+
+
+
+
+
+
+
+            <section class="historico">
+
+
+
+                <div class="titulo-historico">
+
+
+                    <h2>
+                        Histórico
+                    </h2>
+
+
+
+                    <button id="btnLimparHistorico">
+
+                        Limpar
+
+                    </button>
+
+
+
+                </div>
+
+
+
+
+
+                <ul id="listaHistorico">
+
+
+                </ul>
+
+
+
+            </section>
+
+
+
+
+
+        </section>
+
+
+
+    </aside>
+
+
+
+</div>
+
+
+
+
+
+
+<audio id="somGiro">
+
+    <source 
+        src="audio/spin.mp3"
+        type="audio/mpeg">
+
+</audio>
+
+
+
+
+<audio id="somVencedor">
+
+    <source 
+        src="audio/winner.wav"
+        type="audio/wav">
+
+</audio>
+<script>
+console.log("ANTES DOS SCRIPTS");
+</script>
+
+<script src="js/roulette-engine.js"></script>
+
+<script>
+console.log("ENGINE OK");
+</script>
+
+<script src="js/roulette-manager.js"></script>
+
+<script>
+console.log("MANAGER OK");
+</script>
+
+<script src="js/audio-manager.js"></script>
+
+<script>
+console.log("AUDIO OK");
+</script>
+
+<script src="js/app.js"></script>
+</body>
+
+</html>

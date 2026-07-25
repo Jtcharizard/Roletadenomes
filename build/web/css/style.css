@@ -1,0 +1,1011 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+
+    min-height: 100vh;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background:
+        linear-gradient(
+            135deg,
+            #0f172a,
+            #020617
+        );
+
+    color: white;
+
+    padding: 30px;
+
+}
+
+
+
+
+
+.layout {
+
+    display: grid;
+
+    grid-template-columns:
+        1fr 380px;
+
+    gap: 30px;
+
+    max-width: 1500px;
+
+    margin: auto;
+
+}
+
+
+
+
+
+.area-roletas {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 25px;
+
+}
+
+
+
+
+
+.topo {
+
+    text-align: center;
+
+    padding: 20px;
+
+}
+
+
+
+
+
+.topo h1 {
+
+    font-size: 42px;
+
+    margin-bottom: 10px;
+
+}
+
+
+
+
+
+.topo p {
+
+    color: #94a3b8;
+
+    font-size: 18px;
+
+}
+
+
+
+
+
+.container-roletas {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 25px;
+
+}
+.card-roleta {
+
+    background:
+
+        rgba(255,255,255,0.08);
+
+
+    backdrop-filter:
+
+        blur(15px);
+
+
+    border:
+
+        1px solid rgba(255,255,255,0.12);
+
+
+    border-radius:
+
+        25px;
+
+
+    padding:
+
+        25px;
+
+
+    display:
+
+        flex;
+
+
+    flex-direction:
+
+        column;
+
+
+    align-items:
+
+        center;
+
+
+    gap:
+
+        20px;
+
+
+    box-shadow:
+
+        0 20px 40px rgba(0,0,0,0.35);
+
+}
+
+
+
+
+
+.card-roleta h2 {
+
+    font-size:
+
+        26px;
+
+}
+
+
+
+
+
+.card-roleta canvas {
+
+    width:
+
+        100%;
+
+    max-width:
+
+        500px;
+
+    aspect-ratio:
+
+        1 / 1;
+
+
+    border-radius:
+
+        50%;
+
+}
+
+
+
+
+
+.card-roleta button {
+
+    width:
+
+        80%;
+
+
+    padding:
+
+        15px;
+
+
+    border:
+
+        none;
+
+
+    border-radius:
+
+        15px;
+
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #2563eb,
+            #7c3aed
+        );
+
+
+    color:
+
+        white;
+
+
+    font-size:
+
+        18px;
+
+
+    font-weight:
+
+        bold;
+
+
+    cursor:
+
+        pointer;
+
+
+    transition:
+
+        .3s;
+
+}
+
+
+
+
+
+.card-roleta button:hover {
+
+    transform:
+
+        translateY(-3px);
+
+
+    filter:
+
+        brightness(1.15);
+
+}
+
+
+
+
+
+.card-roleta button:disabled {
+
+    opacity:
+
+        0.4;
+
+
+    cursor:
+
+        not-allowed;
+
+}
+.painel-direito {
+
+    display:
+
+        flex;
+
+
+    flex-direction:
+
+        column;
+
+
+    gap:
+
+        20px;
+
+}
+
+
+
+
+
+.painel-controle,
+.resultado,
+.historico {
+
+    background:
+
+        rgba(255,255,255,0.08);
+
+
+    backdrop-filter:
+
+        blur(15px);
+
+
+    border:
+
+        1px solid rgba(255,255,255,0.12);
+
+
+    border-radius:
+
+        25px;
+
+
+    padding:
+
+        25px;
+
+
+    box-shadow:
+
+        0 20px 40px rgba(0,0,0,0.35);
+
+}
+
+
+
+
+
+.painel-controle h2,
+.resultado h2,
+.historico h2 {
+
+    margin-bottom:
+
+        20px;
+
+
+    font-size:
+
+        26px;
+
+}
+
+
+
+
+
+.selecao-roleta {
+
+    display:
+
+        flex;
+
+
+    gap:
+
+        10px;
+
+
+    margin-bottom:
+
+        20px;
+
+}
+
+
+
+
+
+.selecao-roleta button {
+
+    flex:
+
+        1;
+
+
+    padding:
+
+        12px;
+
+
+    border:
+
+        none;
+
+
+    border-radius:
+
+        12px;
+
+
+    background:
+
+        #1e293b;
+
+
+    color:
+
+        white;
+
+
+    cursor:
+
+        pointer;
+
+
+    transition:
+
+        .3s;
+
+}
+
+
+
+
+
+.selecao-roleta button:hover {
+
+    background:
+
+        #334155;
+
+}
+
+
+
+
+
+.selecao-roleta .roleta-selecionada {
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #2563eb,
+            #7c3aed
+        );
+
+}
+.adicionar-nome {
+
+    display:
+
+        flex;
+
+
+    gap:
+
+        10px;
+
+
+    margin-bottom:
+
+        20px;
+
+}
+
+
+
+
+
+.adicionar-nome input {
+
+    flex:
+
+        1;
+
+
+    padding:
+
+        13px;
+
+
+    border:
+
+        none;
+
+
+    border-radius:
+
+        12px;
+
+
+    background:
+
+        rgba(255,255,255,0.12);
+
+
+    color:
+
+        white;
+
+
+    outline:
+
+        none;
+
+
+    font-size:
+
+        15px;
+
+}
+
+
+
+
+
+.adicionar-nome input::placeholder {
+
+    color:
+
+        #94a3b8;
+
+}
+
+
+
+
+
+.adicionar-nome button,
+.acoes button,
+.titulo-historico button {
+
+    padding:
+
+        12px 18px;
+
+
+    border:
+
+        none;
+
+
+    border-radius:
+
+        12px;
+
+
+    background:
+
+        #2563eb;
+
+
+    color:
+
+        white;
+
+
+    font-weight:
+
+        bold;
+
+
+    cursor:
+
+        pointer;
+
+
+    transition:
+
+        .3s;
+
+}
+
+
+
+
+
+.adicionar-nome button:hover,
+.acoes button:hover,
+.titulo-historico button:hover {
+
+    filter:
+
+        brightness(1.15);
+
+}
+
+
+
+
+
+.informacoes ul,
+.historico ul {
+
+    list-style:
+
+        none;
+
+
+    display:
+
+        flex;
+
+
+    flex-direction:
+
+        column;
+
+
+    gap:
+
+        10px;
+
+
+    max-height:
+
+        250px;
+
+
+    overflow-y:
+
+        auto;
+
+}
+
+
+
+
+
+.informacoes li,
+.historico li {
+
+    display:
+
+        flex;
+
+
+    justify-content:
+
+        space-between;
+
+
+    align-items:
+
+        center;
+
+
+    background:
+
+        rgba(255,255,255,0.08);
+
+
+    padding:
+
+        12px;
+
+
+    border-radius:
+
+        12px;
+
+}
+
+
+
+
+
+.editar,
+.remover {
+
+    border:
+
+        none;
+
+
+    padding:
+
+        6px 10px;
+
+
+    border-radius:
+
+        8px;
+
+
+    cursor:
+
+        pointer;
+
+}
+
+
+
+
+
+.editar {
+
+    background:
+
+        #eab308;
+
+}
+
+
+
+
+
+.remover {
+
+    background:
+
+        #ef4444;
+
+}
+
+
+
+
+
+.acoes {
+
+    display:
+
+        flex;
+
+
+    flex-direction:
+
+        column;
+
+
+    gap:
+
+        15px;
+
+
+    margin-top:
+
+        20px;
+
+}
+
+
+
+
+
+.acoes label {
+
+    color:
+
+        #cbd5e1;
+
+
+    font-size:
+
+        14px;
+
+}
+.resultado {
+
+    text-align:
+
+        center;
+
+}
+
+
+
+
+
+#nomeVencedor {
+
+    font-size:
+
+        32px;
+
+
+    color:
+
+        #facc15;
+
+
+    font-weight:
+
+        bold;
+
+
+}
+
+
+
+
+
+#numeroRoleta {
+
+    margin-top:
+
+        10px;
+
+
+    color:
+
+        #94a3b8;
+
+
+    font-size:
+
+        18px;
+
+}
+
+
+
+
+
+.animar-vencedor {
+
+    animation:
+
+        vencedor .8s ease;
+
+}
+
+
+
+
+
+@keyframes vencedor {
+
+    0% {
+
+        transform:
+
+            scale(.5);
+
+        opacity:
+
+            0;
+
+    }
+
+
+    50% {
+
+        transform:
+
+            scale(1.15);
+
+    }
+
+
+    100% {
+
+        transform:
+
+            scale(1);
+
+        opacity:
+
+            1;
+
+    }
+
+}
+
+
+
+
+
+.titulo-historico {
+
+    display:
+
+        flex;
+
+
+    justify-content:
+
+        space-between;
+
+
+    align-items:
+
+        center;
+
+}
+
+
+
+
+
+/* Barra de rolagem */
+
+::-webkit-scrollbar {
+
+    width:
+
+        8px;
+
+}
+
+
+
+
+
+::-webkit-scrollbar-thumb {
+
+    border-radius:
+
+        10px;
+
+
+    background:
+
+        #475569;
+
+}
+
+
+
+
+
+/* Responsividade */
+
+@media(max-width:1200px){
+
+
+    .layout {
+
+        grid-template-columns:
+
+            1fr;
+
+    }
+
+
+    .container-roletas {
+
+        grid-template-columns:
+
+            1fr;
+
+    }
+
+
+}
+
+
+
+
+
+@media(max-width:600px){
+
+
+    body {
+
+        padding:
+
+            15px;
+
+    }
+
+
+
+    .topo h1 {
+
+        font-size:
+
+            32px;
+
+    }
+
+
+
+    .adicionar-nome {
+
+        flex-direction:
+
+            column;
+
+    }
+
+
+
+    .card-roleta button {
+
+        width:
+
+            100%;
+
+    }
+
+}
